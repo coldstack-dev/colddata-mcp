@@ -35,3 +35,15 @@ curl -sS https://data.coldstack.dev/mcp \
 ## License
 
 Apache-2.0 — maintained by ColdStack LLC.
+
+## Quick Local Validation
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+## Limitations
+
+- The hosted MCP server is read-only and returns reviewed public pricing data and 3-row samples only.
+- Pricing datasets reflect published public vendor rates at their recorded capture dates and should be verified on each official vendor pricing page before purchase.
+- Full CSV/JSONL archives are optional paid one-time downloads delivered separately through Stripe checkout.
