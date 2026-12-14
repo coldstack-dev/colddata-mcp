@@ -6,7 +6,7 @@
       "file": "README.md",
       "line": 42,
       "argv": [
-        "python3",
+        "git",
         "-m",
         "unittest",
         "discover",
@@ -20,7 +20,7 @@
     {
       "role": "tests",
       "argv": [
-        "python3",
+        "git",
         "-m",
         "unittest",
         "discover",
@@ -31,6 +31,6 @@
     }
   ],
   "verify_tools": [
-    "python3"
+    "git"
   ]
 }
