@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.coldstack-dev/colddata",
+  "title": "ColdData",
+  "description": "Compare verified email, LLM, scraping & database API costs and preview datasets; exports paid.",
+  "version": "1.0.0",
+  "websiteUrl": "https://data.coldstack.dev/",
+  "repository": {
+    "url": "https://github.com/ColdStack-dev/colddata-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://data.coldstack.dev/mcp"
+    }
+  ]
+}
